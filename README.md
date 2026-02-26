@@ -230,8 +230,8 @@ StellarMart-Excel-Analytics/
 ## 👤 Author
 
 **[Desmond Aziega]**  
-Data Analytics Consultant | E-Commerce & Retail Analytics  
-[LinkedIn Profile](#) · [Portfolio](#)
+Data Analytics | E-Commerce & Retail Analytics  
+[https://www.linkedin.com/in/desmond-aziega/](#) · [Portfolio](#)
 
 ---
 
