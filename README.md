@@ -9,6 +9,16 @@
 
 > **A full end-to-end Excel analytics project** — from raw, messy data to three interactive dashboards with pivot tables, slicers, and actionable business insights for a mid-sized retail chain.
 
+![Executive dashboard](screenshots/01_executive_dashboard.png)
+
+**Key results**
+
+**Growth:** Revenue grew 4.0% YoY to $6.79M, with East (+21.7%) offsetting declines in West and South, which hold 51% of revenue.
+
+**Categories:** Clothing led growth (+15.3%) while Groceries fell 5.6%, prompting a basket-size and subscription recommendation.
+
+**Build:** Excel with Power Query, six PivotTables, slicers and a dual-axis YoY combo chart.
+
 ---
 
 ## 📋 Table of Contents
@@ -229,9 +239,9 @@ StellarMart-Excel-Analytics/
 
 ## 👤 Author
 
-**[Desmond Aziega]**  
-Data Analytics | E-Commerce & Retail Analytics  
-[https://www.linkedin.com/in/desmond-aziega/](#) · [Portfolio](#)
+**Desmond Aziega**, Financial Analyst (FP&A, variance analysis) · Murcia, Spain
+
+[LinkedIn](https://www.linkedin.com/in/desmond-aziega/) · [GitHub](https://github.com/Daziega)
 
 ---
 
